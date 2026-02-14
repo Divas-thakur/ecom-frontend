@@ -6,12 +6,9 @@ import UserContext from './context1/UserContext.jsx'
 import UserState1 from './context1/UserState1.jsx'
 
 createRoot(document.getElementById('root')).render(
- <UserState1>
+  <StrictMode>
+    <UserState1>
       <App />
-
-      
-
- </UserState1>
-  
-  
+    </UserState1>
+  </StrictMode>
 )
